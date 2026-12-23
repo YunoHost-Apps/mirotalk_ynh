@@ -7,7 +7,7 @@ name = "MiroTalk"
 description.en = "Real-Time Video Conferences Up to 8k and 60fps"
 description.fr = "Vidéoconférences en temps réel jusqu'à 8k et 60fps"
 
-version = "2026.12.11~ynh1"
+version = "2026.12.20~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -44,8 +44,8 @@ ram.runtime = "100M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/miroslavpejic85/mirotalk/archive/4a3ec5600af9908d5706732f01267db279049566.tar.gz"
-    sha256 = "ac93d56104634c5ed9c90099215057da8d9a8ea55bafdfcfe814686dcf5d79d2"
+    url = "https://github.com/miroslavpejic85/mirotalk/archive/9b649d3fb50d1f5df9c8aa1a86cd3d70910563ce.tar.gz"
+    sha256 = "24b81797930950c85875723fe2c62971a8c11da3d3a079d37de85b334a34a864"
     autoupdate.upstream = "https://github.com/miroslavpejic85/mirotalk/"
     autoupdate.strategy = "latest_github_commit"
 
